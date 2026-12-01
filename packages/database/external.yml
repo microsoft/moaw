@@ -785,3 +785,19 @@
     - https://github.com/ChristopheGigax-Microsoft
   duration_minutes: null # Required: replace with a positive integer.
   tags: github, administration, rulesets, pull requests, ci
+
+- title: Build a Python hosted agent with LangChain and Foundry IQ
+  description: Build a LangChain agent, connect it to an existing Foundry IQ knowledge base, deploy it to Microsoft Foundry, and explore observability and evaluations.
+  url: https://moaw.dev/workshop/?src=gh:ChristopheGigax-Microsoft/foundry-hostedagent-aisearch-workshop/main/docs/
+  github_url: https://github.com/ChristopheGigax-Microsoft/foundry-hostedagent-aisearch-workshop
+  language: en
+  last_updated: 2026-11-30
+  type: workshop
+  level: intermediate
+  authors:
+    - Christophe Gigax
+  contacts:
+    - '@ChristopheGigax-Microsoft'
+  duration_minutes: 60
+  audience: developers
+  tags: python, langchain, microsoft foundry, hosted agent, foundry iq, azure ai search, evaluation
